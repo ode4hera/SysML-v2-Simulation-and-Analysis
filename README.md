@@ -4,6 +4,7 @@
 
 [![Package Checks](https://github.com/ode4hera/SysML-v2-Simulation-and-Analysis/workflows/Package%20Checks/badge.svg)](https://github.com/ode4hera/SysML-v2-Simulation-and-Analysis/actions/workflows/package_checks.yml)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Sysand](https://img.shields.io/badge/sysand-Simulation%20and%20Analysis-blue)](https://sysand.com/projects/ode4hera/simulation-and-analysis/)
 
 This repository contains a SysML v2 library package for modeling simulation problems, in particular multidisciplinary simulation and support for uncertainty quantification.
 Refer to the package [readme](simulation_analysis/README.md) and [examples](simulation_analysis/examples/) for more details.
