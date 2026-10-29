@@ -2,7 +2,7 @@
   "name": "Simulation and Analysis",
   "publisher": "ode4hera",
   "description": "Library for modeling simulation and analysis concepts, in particular related to Model-Based Design (MBD) and Multidisciplinary Design Analysis and Optimization (MDAO).",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "license": "MIT",
   "maintainer": [
     "German Aerospace Center (DLR) <digital.engineering@dlr.de>"

@@ -3,6 +3,7 @@
 ## Unreleased: FMI package in its own file
 
 - The `'FMIv2.0.5'` package moved out of `ModelBasedDesign.sysml` into its own file `FMI.sysml` as a library package; `ModelBasedDesign` still re-exports it, so existing imports keep working
+- Update to latest [Requirement Management](https://github.com/ode4hera/SysML-v2-Requirements-Management) library and fix SYSMOD dependencies in examples.
 
 ## 2026-07-14: v2.0.2
 
